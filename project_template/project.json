@@ -1,0 +1,27 @@
+{
+  "title": "Why super clipping vanished",
+  "format": "longform",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "shots_script": "shots.py",
+  "track": {
+    "files": ["assets/track/track.glb"],
+    "hide_prefixes": ["COLL_", "PHYS_", "AC_", "LOD1_", "LOD2_"],
+    "min_rough": 0.6
+  },
+  "line": "assets/track/line.json",
+  "light": {"sun_el": 38, "sun_rot": 230, "sun": 4.2, "sky": 0.16, "exposure": -0.25},
+  "speed": {"vmax": 91.0, "alat": 36.0, "brake": 38.0, "acc": 11.0},
+  "car_kit": {
+    "wheel_radius": 0.36,
+    "spin_names": ["spinLF", "spinRF", "spinLR", "spinRR"],
+    "steer_names": ["steerLF", "steerRF"],
+    "tyre_prefix": "TYRE",
+    "hide": [],
+    "seat": {"x": 0.0, "y": 0.53, "z": -0.31, "rot_z": 180, "cut_z": 0.50, "hide": ["boots"]}
+  },
+  "cars": {
+    "A": {"file": "assets/cars/car_a.glb", "driver": "assets/drivers/driver_a.glb", "team": "Team A", "color": [0, 210, 190]},
+    "B": {"file": "assets/cars/car_b.glb", "driver": "assets/drivers/driver_b.glb", "team": "Team B", "color": [255, 135, 0]}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "music": {"bpm": 108, "key": 40, "seed": 7,
+            "sections": [[0, 4, 0, "minor"], [4, 9, 1, "minor"], [9, 14, -1, "minor"], [14, 19, 2, "minor"], [19, 24, 3, "major"]],
+            "braams": [[0, 1.0], [14, 0.8]], "risers": [[12.6, 14]], "drops": [], "hits": [15.0]},
+  "sfx": [
+    {"shot": 1, "kind": "engine", "mode": "pass", "engine": "v6h", "at": 0.3, "gain": 0.55},
+    {"shot": 2, "kind": "engine", "mode": "cruise", "engine": "v6h", "gain": 0.4},
+    {"shot": 2, "kind": "wind", "gain": 0.25},
+    {"shot": 4, "kind": "engine", "mode": "decel", "engine": "v6h", "gain": 0.5},
+    {"shot": 5, "kind": "crowd", "gain": 0.3}
+  ],
+  "levels": {"music_lu": -13, "sfx_lu": -12, "target_lufs": -14, "ceiling_dbtp": -1.2, "duck_db": -3}
+}

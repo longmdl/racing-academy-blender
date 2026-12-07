@@ -1,0 +1,31 @@
+{
+  "total": 24.0,
+  "intro_title": "Intro",
+  "shots": {"1": [0.0, 4.0], "2": [4.0, 9.0], "3": [9.0, 14.0], "4": [14.0, 19.0], "5": [19.0, 24.0]},
+  "chapters": [
+    {"t": 4.0, "n": "1", "title": "The problem", "yt": "The problem"},
+    {"t": 14.0, "n": "2", "title": "The fix", "yt": "The fix"}
+  ],
+  "callouts": [
+    {"t": 15.0, "e": 19.0, "big": "7", "unit": "MJ", "label": "Max recharge per lap", "sub": "was 8 MJ", "color": "accent"}
+  ],
+  "terms": [
+    {"t": 5.0, "e": 8.5, "term": "Super clipping", "def": "Harvesting energy while the driver is still flat out"}
+  ],
+  "charts": [
+    {"t": 9.2, "e": 13.8, "title": "Speed down the straight", "unit": "km/h", "reveal": 3.0,
+     "x": [0, 100, 200, 300, 400, 500, 600],
+     "series": [{"label": "Before", "color": "bad", "y": [240, 290, 318, 320, 300, 282, 270]},
+                {"label": "After", "color": "good", "y": [240, 290, 318, 328, 330, 329, 326]}],
+     "marks": [{"x": 300, "label": "Clipping starts"}]}
+  ],
+  "bars": [
+    {"t": 19.2, "e": 23.8, "title": "Peak super-clip power", "unit": " kW", "max": 400,
+     "rows": [{"l": "Before", "v": 250, "color": "bad"}, {"l": "After", "v": 350, "color": "good", "t": 20.0}]}
+  ],
+  "panels": [],
+  "no_tags": ["3"],
+  "capfix": {"SEVEN MEGAJOULES": "7 MJ"},
+  "teams": {"A": ["Team A", [0, 210, 190]], "B": ["Team B", [255, 135, 0]]},
+  "theme": {"accent": [255, 92, 42], "accent2": [40, 150, 255], "captions": true}
+}
